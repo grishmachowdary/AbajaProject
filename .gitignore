@@ -1,0 +1,6 @@
+yolop_env/
+runs/
+*.mp4
+weights/End-to-end.pth
+__pycache__/
+*.pyc
